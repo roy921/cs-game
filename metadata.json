@@ -1,0 +1,6 @@
+{
+  "name": "심야 편의점 검문소",
+  "description": "서류와 물품의 모순을 찾아 진상 손님을 가려내는 심야 편의점 검문 웹게임",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
